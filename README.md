@@ -10,8 +10,8 @@ I make small tools for finance, maps, chess and AI agents.
 
 Tools for working with AI agents:
 
-- [make-skill](https://github.com/Sashun8/make-skill): write a skill and test that it fires when it should.
-- [find-polluter](https://github.com/Sashun8/find-polluter): find the test that breaks the others.
+- [make-skill](https://github.com/Sashun8/make-skill): make and test agent skills. A changed version of Anthropic's skill-creator with a fixed trigger test.
+- [find-polluter](https://github.com/Sashun8/find-polluter): find the test that leaves stray files behind. A fixed version of a script from obra/superpowers.
 - [loose-ends](https://github.com/Sashun8/loose-ends): find what you asked Claude Code for that never got done.
 - [taste-check](https://github.com/Sashun8/taste-check): predict what someone will dislike, and keep score.
 - [repo-ready](https://github.com/Sashun8/repo-ready): check a folder before making it public.
